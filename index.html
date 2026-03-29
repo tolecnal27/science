@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+   <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+   <link rel="stylesheet" href="assets/css/styles.css">
+
+   <title>EcoVision: Protecting Our Planet</title>
+</head>
+<body>
+
+<header class="header" id="header">
+<nav class="nav container">
+   <a href="#" class="nav__logo">
+      <img src="assets/img/logo.svg" alt="logo">
+      <span>EcoVision</span>
+   </a>
+
+   <div class="nav__menu" id="nav-menu">
+      <ul class="nav__list">
+         <li><a href="#home" class="nav__link active-link">Home</a></li>
+         <li><a href="#articles" class="nav__link">Articles</a></li>
+         <li><a href="#gallery" class="nav__link">Gallery</a></li>
+         <li><a href="#tips" class="nav__link">Tips & Facts</a></li>
+         <li><a href="#conclusion" class="nav__link">Conclusion</a></li>
+      </ul>
+      <div class="nav__close" id="nav-close"><i class="ri-close-large-line"></i></div>
+   </div>
+
+   <div class="nav__buttons">
+      <i class="ri-moon-fill nav__theme" id="theme-button"></i>
+      <div class="nav__toggle" id="nav-toggle"><i class="ri-apps-2-fill"></i></div>
+   </div>
+</nav>
+</header>
+
+<main class="main">
+
+<!-- Home Section -->
+<section class="home section" id="home">
+<img src="assets/img/h0.png" alt="image" class="home__bg">
+<div class="home__blur"></div>
+<div class="home__container container grid">
+   <div class="home__data">
+      <h1 class="home__title">EcoVision: <br>Protecting Our <br>Planet</h1>
+      <p class="home__description">
+         Explore the causes of global warming, Philippine waste management, and the 5Rs approach to sustainability. Learn how you can make a difference today!
+      </p>
+      <a href="#articles" class="button button__opa-30">
+         Read Articles
+         <i class="ri-arrow-right-long-fill"></i>
+      </a>
+   </div>
+
+   <div class="home__swiper swiper">
+      <div class="swiper-wrapper">
+         <article class="home__article swiper-slide">
+            <img src="assets/img/h1.jpg" alt="image" class="home__img">
+         </article>
+         <article class="home__article swiper-slide">
+            <img src="assets/img/h2.jpg" alt="image" class="home__img">
+         </article>
+         <article class="home__article swiper-slide">
+            <img src="assets/img/h6.png" alt="image" class="home__img">
+         </article>
+      </div>
+      <div class="swiper-button-prev"><i class="ri-arrow-left-long-fill"></i></div>
+      <div class="swiper-button-next"><i class="ri-arrow-right-long-fill"></i></div>
+   </div>
+</div>
+</section>
+
+<!-- Articles Section -->
+<section class="articles section" id="articles">
+  <h2 class="section__title">Explore Environmental Topics</h2>
+  <div class="articles__container container grid">
+
+    <!-- Global Warming -->
+    <a href="global-warming.html" class="article__card">
+      <img src="assets/img/global-warming.png" alt="Global Warming" class="article__img">
+      <div class="article__data">
+        <h3>Causes of Global Warming</h3>
+        <p>Understand greenhouse gases, deforestation, and human activities affecting our climate.</p>
+      </div>
+    </a>
+
+    <!-- Philippine Waste Management -->
+    <a href="philippine-waste-management.html" class="article__card">
+      <img src="assets/img/philippine-waste.png" alt="Philippine Waste Management" class="article__img">
+      <div class="article__data">
+        <h3>Philippine Waste Management</h3>
+        <p>Learn how waste is managed in the Philippines and the challenges the country faces.</p>
+      </div>
+    </a>
+
+    <!-- 5Rs -->
+    <a href="5rs.html" class="article__card">
+      <img src="assets/img/5rs.png" alt="5Rs" class="article__img">
+      <div class="article__data">
+        <h3>Refuse, Reduce, Reuse, Repair, Recycle</h3>
+        <p>Practical ways to live sustainably by following the 5Rs approach.</p>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section class="gallery section" id="gallery">
+<h2 class="section__title">See Climate Change in Action</h2>
+<div class="gallery__container container grid">
+
+   <a href="https://courier.unesco.org/en/articles/glaciers-fragile-mirrors-climate-change" 
+      target="_blank" class="gallery__card">
+      <img src="assets/img/melting-glaciers.png" alt="Melting Glaciers" class="gallery__img">
+      <div class="gallery__shadow"></div>
+      <div class="gallery__data">
+         <h3 class="gallery__subtitle">Melting Glaciers</h3>
+         <h2 class="gallery__title">Arctic Circle</h2>
+      </div>
+   </a>
+
+   <a href="https://wmo.int/news/media-centre/climate-change-transforms-pacific-islands" 
+      target="_blank" class="gallery__card">
+      <img src="assets/img/floods.png" alt="Flooded Towns" class="gallery__img">
+      <div class="gallery__shadow"></div>
+      <div class="gallery__data">
+         <h3 class="gallery__subtitle">Rising Seas</h3>
+         <h2 class="gallery__title">Pacific Islands</h2>
+      </div>
+   </a>
+
+   <a href="https://education.nationalgeographic.org/resource/amazon-deforestation-and-climate-change/" 
+      target="_blank" class="gallery__card">
+      <img src="assets/img/reforestation.png" alt="Reforestation" class="gallery__img">
+      <div class="gallery__shadow"></div>
+      <div class="gallery__data">
+         <h3 class="gallery__subtitle">Hope in Action</h3>
+         <h2 class="gallery__title">Amazon Rainforest</h2>
+      </div>
+   </a>
+
+   <a href="https://denmark.dk/innovation-and-design/clean-energy" 
+      target="_blank" class="gallery__card">
+      <img src="assets/img/solar.png" alt="Renewable Energy" class="gallery__img">
+      <div class="gallery__shadow"></div>
+      <div class="gallery__data">
+         <h3 class="gallery__subtitle">Renewable Future</h3>
+         <h2 class="gallery__title">Denmark</h2>
+      </div>
+   </a>
+
+</div>
+</section>
+
+<!-- Tips & Facts Section -->
+<section class="advertisement section" id="tips">
+<div class="join__container container grid">
+   <div class="join__data">
+      <h2 class="section__title">Tips & Facts</h2>
+      <p class="join__description">
+         Simple actions can make a big difference. Here are some tips to help reduce your environmental footprint:
+      </p>
+      <ul>
+         <li>Segregate your waste properly and recycle.</li>
+         <li>Use reusable bags, bottles, and containers.</li>
+         <li>Plant trees and support reforestation projects.</li>
+         <li>Save energy by turning off unused appliances.</li>
+         <li>Educate others about the importance of the 5Rs.</li>
+      </ul>
+   </div>
+   <img src="assets/img/tips.png" alt="Tips Image" class="join__img">
+</div>
+</section>
+
+<!-- Conclusion Section -->
+<section class="conclusion section" id="conclusion">
+<h2 class="section__title">Conclusion</h2>
+<p>Protecting the environment is everyone’s responsibility. By understanding global warming, practicing proper waste management, and following the 5Rs, we can make a real difference for future generations.</p>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+<div class="footer__container container grid">
+   <a href="#" class="footer__logo">
+      <img src="assets/img/logo.svg" alt="image">
+      <span>EcoVision</span>
+   </a>
+
+   <div class="footer__content grid">
+      <div>
+         <h3 class="footer__title">About</h3>
+         <ul class="footer__links">
+            <li><a href="#" class="footer__link">Our Mission</a></li>
+            <li><a href="#articles" class="footer__link">Articles</a></li>
+            <li><a href="#tips" class="footer__link">Insights</a></li>
+         </ul>
+      </div>
+
+      <div>
+         <h3 class="footer__title">References</h3>
+         <ul class="footer__links">
+            <li><a href="https://education.nationalgeographic.org/resource/climate-change/" target="_blank" class="footer__link">National Geographic</a></li>
+            <li><a href="https://www.denr.gov.ph/" target="_blank" class="footer__link">DENR Philippines</a></li>
+            <li><a href="https://climate.nasa.gov/" target="_blank" class="footer__link">NASA Climate</a></li>
+         </ul>
+      </div>
+
+
+      <div>
+         <h3 class="footer__title">Social</h3>
+         <div class="footer__social">
+            <a href="#" target="_blank" class="footer__social-link"><i class="ri-facebook-circle-line"></i></a>
+            <a href="#" target="_blank" class="footer__social-link"><i class="ri-instagram-line"></i></a>
+            <a href="#" target="_blank" class="footer__social-link"><i class="ri-youtube-line"></i></a>
+         </div>
+      </div>
+   </div>
+</div>
+</footer>
+
+<script src="assets/js/scrollreveal.min.js"></script>
+<script src="assets/js/swiper-bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
